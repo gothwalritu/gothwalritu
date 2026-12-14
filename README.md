@@ -11,7 +11,7 @@ I worked on Credit Risk: Application Scorecard, Behavior Scorecard and collectio
 
 - 🌱 I’m currently learning how to implement the application of agentic and generative AI to automate the underwriting process.
 
-- 👯 I’m looking to collaborate on data science and AI applications.
+- 👯 I’m looking to collaborate on data science and AI applications in any domain.
 
 - 📫 How to reach me: email- gothwalritu@gmail.com and linkedin - www.linkedin.com/in/ritugothwal 
       
